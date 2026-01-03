@@ -1,0 +1,6 @@
+
+{
+  "name": "Zenith Fitness Tracker",
+  "description": "A comprehensive fitness tracking application featuring BMI analysis, workout suggestions, workout logging, and an interactive exercise reference guide.",
+  "requestFramePermissions": []
+}
